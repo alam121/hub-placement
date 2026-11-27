@@ -13,7 +13,7 @@ from leakage import solve_q
 from make_worlds import boxes, nav2_map
 
 KIND, LAY, MODE, RTF = sys.argv[1], int(sys.argv[2]), sys.argv[3], float(sys.argv[4])
-VERIFIED = MODE in ("verified", "verified2")
+VERIFIED = MODE in ("verified", "verified2", "willow_nav")
 Q = 0.25
 D = f"/home/claude/gz/multi/exact/{MODE}/{KIND}{LAY}"
 import os; os.makedirs(D, exist_ok=True)
@@ -28,6 +28,13 @@ if VERIFIED:
     A = ((sc["A"] == 1) & (slack >= P95)).astype(np.int64)
     for (i, j) in FAILED: A[i, j] = 0
     print("verified reachability: removed", int(sc["A"].sum() - A.sum()), "of", int(sc["A"].sum()), "arcs")
+    if MODE == "willow_nav":
+        # Willow: additionally require a single-robot Nav2 leg that succeeded with >= 2.7 s to spare (exact/willow_nav_rule.json)
+        cal = json.load(open(f"/home/claude/gz/multi/exact/willow_cal/{KIND}{LAY}/gazebo_results.json"))
+        ok = {(l["dock"], l["zone"]) for r_ in cal for l in r_["legs"] if l["status"] == "succeeded" and l["arrival"] <= l["deadline"] - 2.7}
+        for (i, j) in zip(*np.where(A == 1)):
+            if (int(i), int(j)) not in ok: A[i, j] = 0
+        print("Nav2-calibrated: keeps", int(A.sum()), "arcs")
     sc = dict(sc, A=A)
     if MODE == "verified2":
         # zones receiving >= 2 robots: require slack >= the shared-zone delay bound measured in the model round
@@ -57,9 +64,11 @@ for k, (x0, x1, y0, y1) in enumerate(boxes(geo)):
     else:
         links.append(f'<link name="w{k}"><pose>{cx} {cy} 0.5 0 0 0</pose><collision name="c"><geometry><box><size>{gres*(x1-x0)} {gres*(y1-y0)} 1</size></box></geometry></collision></link>')
 if FINE:
-    # thousands of static shapes stall the physics engine's first step, so walls are not physical here; Nav2 plans on
-    # the map as usual, and the runner records each robot's clearance from the real walls to detect any contact
-    links = []
+    # thousands of separate wall boxes stall the physics engine's first step, so all walls become ONE triangle mesh
+    # (a single collision shape); the runner also records each robot's clearance from the real walls
+    sys.path.insert(0, "/home/claude/gz/multi"); import wall_mesh
+    wall_mesh.write(occ_f, RES, f"{D}/walls.stl")
+    links = [f'<link name="w"><collision name="c"><geometry><mesh><uri>file://{D}/walls.stl</uri></mesh></geometry></collision></link>']
     from scipy.ndimage import distance_transform_edt
     np.save(f"{D}/clearance.npy", distance_transform_edt(~occ_f) * RES)
 robot = open("/home/claude/gz/robot/model.sdf").read()
@@ -98,6 +107,8 @@ os.chdir(cwd)
 base = yaml.safe_load(open("/home/claude/gz/nav2_params.yaml"))
 base["bt_navigator"]["ros__parameters"]["odom_topic"] = "odom"
 base["map_server"]["ros__parameters"]["yaml_filename"] = f"{D}/maps/map.yaml"
+if KIND == "willow":   # RPP's look-ahead collision check stalls in 0.9 m doorways; walls are physical (mesh) and clearance is logged
+    base["controller_server"]["ros__parameters"]["FollowPath"]["use_collision_detection"] = False
 OBST = dict(plugin="nav2_costmap_2d::ObstacleLayer", enabled=True, observation_sources="fleet",
             fleet=dict(topic="fleet_scan", data_type="LaserScan", marking=True, clearing=True, inf_is_valid=True,
                        raytrace_max_range=6.0, obstacle_max_range=5.5, max_obstacle_height=2.0, min_obstacle_height=-1.0))

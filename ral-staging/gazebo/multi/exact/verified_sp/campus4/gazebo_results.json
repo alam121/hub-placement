@@ -1,0 +1,55 @@
+[
+ {
+  "pair": 0,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 1,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 2,
+    "dock": 9,
+    "zone": 7,
+    "status": "succeeded",
+    "arrival": 19.403999999999996,
+    "model_time": 16.2761423749154,
+    "deadline": 23.119595949289334,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 31.425475630633294,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 39.15104794502258,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 2,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 1,
+    "dock": 4,
+    "zone": 5,
+    "status": "succeeded",
+    "arrival": 12.956000000000003,
+    "model_time": 13.266329957741112,
+    "deadline": 23.119595949289334,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 27.128915935437785,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 26.212634325027466,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ }
+]

@@ -114,9 +114,12 @@ if os.path.exists(f"{R}/willow_results.json"):
 var = json.load(open(f"{G}/multi/exact/verified_all/variability.json"))["summary"]
 modes = {"model": "model reachability", "verified_all": ("slack-verified reachability (slack $\\ge$ 3.8\\,s, fixed before these runs), each dispatch executed three times; Nav2 gains are means over the three repetitions. "
          f"Run-to-run variability: median arrival spread {var['range_median']:.2f}\\,s, {var['on_time_flips']} of {var['legs_with_reps']} legs changed on-time status, maximum spread {var['range_max']:.0f}\\,s (converging robots)"),
-         "verified2": "concurrency-aware reachability (additionally, for zones served by $\\ge2$ robots, slack $\\ge$ 9.66\\,s: the 95th percentile of shared-zone arrival delays in the model-reachability round, computed on the 14 layouts complete when this round was planned; 9.6\\,s on all 15)"}
-for M, desc, suf in [(m, d, "") for m, d in modes.items()] + [("model", "Willow Garage floor plan, model reachability", "_willow"),
-                                                             ("verified_all", "Willow Garage floor plan, slack-verified reachability", "_willow")]:
+         "verified2": "concurrency-aware reachability (additionally, for zones served by $\\ge2$ robots, slack $\\ge$ 9.66\\,s: the 95th percentile of shared-zone arrival delays in the model-reachability round, computed on the 14 layouts complete when this round was planned; 9.6\\,s on all 15)",
+         "perc": "slack-verified reachability with realistic perception: AMCL per robot on a simulated 2-D lidar (180 beams over 360$^\\circ$, 0.1--30\\,m, range noise $\\sigma=2$\\,cm, 1\\% dropouts; rays cast against the map, the other robots and pedestrians) and drifting wheel odometry (body-frame increments; distance-proportional variance $0.01|\\Delta s|$\\,m$^2$, heading variance $4.3\\times10^{-4}|\\Delta\\theta|+3\\times10^{-5}|\\Delta s|$\\,rad$^2$, per-robot scale error $\\sigma=1\\%$ and curvature bias $\\sigma=0.1^\\circ$/m; an 80\\,m out-and-back ends 2.9\\,m off on average). Costmaps take obstacles from the lidar only; AMCL is re-initialized at the true start pose before each dispatch; real-time factor 0.4. Layouts warehouse 2 and 3 involve no robot motion and are omitted",
+         "verified_sp": "slack-verified reachability with interference-aware service points: for each zone served by $\\ge2$ robots, candidate points within 3\\,m (1.4\\,m apart) are assigned so that each later robot's last 10\\,m of planned path keeps $\\ge1.25$\\,m from earlier robots' service points, then offsets are minimized (9 of 18 groups violated this before, none after). Ground-truth pose",
+         "sp_perc": "slack-verified reachability, interference-aware service points, the realistic perception of the AMCL round, and six kinematic pedestrians (0.25\\,m discs, 1\\,m/s, random goals, not yielding to robots) seen by the lidar"}
+for M, desc, suf in [(m, d, "") for m, d in modes.items()] + [("verified", "Willow Garage floor plan, slack-verified reachability with the 3.8\\,s slack calibrated on the synthetic maps (ground-truth pose, real-time factor 0.5)", "_willow"),
+     ("willow_nav", "Willow Garage floor plan, per-building Nav2 calibration (rule fixed before calibration): each of the 85 candidate arcs passing the slack rule was driven alone by Nav2 (the two idle robots parked at the sites farthest from it); an arc was kept only if it succeeded with arrival at least 2.7\\,s (the 95th-percentile concurrent delay on the synthetic maps) before its deadline. 38 of 85 arcs were kept (8, 7, 8, 5, 10 per layout); the $q=0.25$ game was re-solved on them", "_willow")]:
     p = f"{G}/multi/exact/{M}/summary{suf}.json"
     if not os.path.exists(p): continue
     sm = json.load(open(p))
@@ -130,6 +133,20 @@ for M, desc, suf in [(m, d, "") for m, d in modes.items()] + [("model", "Willow 
         T(f"{r['layout']} & {r['pairs']} & {r['P']:.2f} & {np.mean(r['realized_fixed']):.2f} & {r['model_gain']:.1f} & {np.mean(r['realized_gain']):.1f} & {', '.join(f'({a},{b})' for a, b in fa) or '--'}\\\\")
     T(f"\\midrule mean $\\pm$ 95\\% CI & & & & ${s['model_gain'][0]:.1f}\\pm{s['model_gain'][1]:.1f}$ & ${s['realized_gain'][0]:.1f}\\pm{s['realized_gain'][1]:.1f}$ & \\\\")
     T("\\bottomrule\\end{tabular}\\end{table}")
+
+# camera-based leakage
+C = json.load(open(f"{R}/camera_study.json")); CL = {(r["map"], r["layout"]): r for r in json.load(open(f"{R}/camera_closed_loop.json"))}
+T("\\begin{table}[h]\\centering\\caption{Camera-based leakage: gain over best fixed staging (\\%) under configuration-dependent $q_d$ for the geometry-aware optimum, the optimum for the mean $\\bar q$, and the concealed optimum $x^0$; 1, 2 or 4 cameras (20\\,m line-of-sight range, detection probability 0.5 per shift). Last columns: closed loop, two cameras, 1000 paired shifts.}\\label{tab:s-cam}\\scriptsize")
+T("\\begin{tabular}{@{}lrrrrrrrrrrr@{}}\\toprule & \\multicolumn{3}{c}{1 camera} & \\multicolumn{3}{c}{2 cameras} & \\multicolumn{3}{c}{4 cameras} & \\multicolumn{2}{c}{closed loop}\\\\ layout & geo & $\\bar q$ & $x^0$ & geo & $\\bar q$ & $x^0$ & geo & $\\bar q$ & $x^0$ & geo & $\\bar q$\\\\\\midrule")
+keys = sorted({(r["map"], r["layout"]) for r in C})
+for k in keys:
+    cells = []
+    for n in (1, 2, 4):
+        r = next(r for r in C if (r["map"], r["layout"]) == k and r["n_cam"] == n)
+        cells += [f"{r['geo']:.1f}", f"{r['x*(qbar)']:.1f}", f"{r['x*(0)']:.1f}"]
+    cl = CL.get(k, {}); cells += [f"{cl.get('geo', float('nan')):.1f}", f"{cl.get('x*(qbar)', float('nan')):.1f}"]
+    T(f"{k[0]} {k[1]} & " + " & ".join(cells) + "\\\\")
+T("\\bottomrule\\end{tabular}\\end{table}")
 
 open("/home/claude/ral/paper/supplement_tables.tex", "w").write("\n".join(out))
 print("wrote", len(out), "lines")

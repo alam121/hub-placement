@@ -1,0 +1,128 @@
+[
+ {
+  "layout": "campus0",
+  "zone": 0,
+  "robots": 3,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "campus1",
+  "zone": 11,
+  "robots": 2,
+  "clear_before": 0.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "campus1",
+  "zone": 11,
+  "robots": 2,
+  "clear_before": 0.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "campus1",
+  "zone": 9,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "campus1",
+  "zone": 9,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "campus3",
+  "zone": 9,
+  "robots": 3,
+  "clear_before": 0.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "office0",
+  "zone": 10,
+  "robots": 3,
+  "clear_before": 0.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "office2",
+  "zone": 8,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "office2",
+  "zone": 8,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "office2",
+  "zone": 8,
+  "robots": 2,
+  "clear_before": 0.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "office3",
+  "zone": 8,
+  "robots": 3,
+  "clear_before": 0.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse0",
+  "zone": 8,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse0",
+  "zone": 8,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse0",
+  "zone": 8,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse4",
+  "zone": 10,
+  "robots": 2,
+  "clear_before": 1.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse4",
+  "zone": 10,
+  "robots": 2,
+  "clear_before": 1.0,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse4",
+  "zone": 10,
+  "robots": 2,
+  "clear_before": 1.4142135623730951,
+  "clear_after": 1.4142135623730951
+ },
+ {
+  "layout": "warehouse4",
+  "zone": 10,
+  "robots": 2,
+  "clear_before": 1.0,
+  "clear_after": 1.4142135623730951
+ }
+]

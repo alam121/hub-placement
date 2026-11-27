@@ -318,3 +318,90 @@ warehouse3 & 1 & 12.53 & 12.53 & 0.0 & 0.0 & --\\
 warehouse4 & 3 & 12.65 & 12.65 & 0.2 & 0.2 & --\\
 \midrule mean $\pm$ 95\% CI & & & & $3.3\pm2.5$ & $2.0\pm1.4$ & \\
 \bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\caption{Concurrent Nav2 execution of every dispatch the policies can produce, slack-verified reachability with realistic perception: AMCL per robot on a simulated 2-D lidar (180 beams over 360$^\circ$, 0.1--30\,m, range noise $\sigma=2$\,cm, 1\% dropouts; rays cast against the map, the other robots and pedestrians) and drifting wheel odometry (body-frame increments; distance-proportional variance $0.01|\Delta s|$\,m$^2$, heading variance $4.3\times10^{-4}|\Delta\theta|+3\times10^{-5}|\Delta s|$\,rad$^2$, per-robot scale error $\sigma=1\%$ and curvature bias $\sigma=0.1^\circ$/m; an 80\,m out-and-back ends 2.9\,m off on average). Costmaps take obstacles from the lidar only; AMCL is re-initialized at the true start pose before each dispatch; real-time factor 0.4. Layouts warehouse 2 and 3 involve no robot motion and are omitted. Three Nav2 stacks run throughout; robots perceive each other through shared poses. Values are exact expectations over the policy distribution and robot success draws, with Nav2 deciding which legs are on time. Per repetition: 52 dispatches (27 with $\ge$2 robots moving, 8 with 3), 87 legs, 81 on time, 3 aborted, 3 late.}\label{tab:s-exact-perc}\scriptsize
+\begin{tabular}{@{}lrrrrrl@{}}\toprule layout & pairs & $P$ (model) & fixed (Nav2) & gain model (\%) & gain Nav2 (\%) & failed arcs (dock,zone)\\\midrule
+campus0 & 6 & 12.70 & 12.70 & 7.6 & -4.3 & (8,11)\\
+campus1 & 9 & 12.70 & 12.70 & 16.1 & 16.1 & --\\
+campus2 & 6 & 14.03 & 14.03 & 2.8 & 2.8 & --\\
+campus3 & 10 & 13.53 & 13.53 & 7.5 & 7.5 & --\\
+campus4 & 3 & 14.37 & 14.37 & 0.5 & 0.5 & --\\
+office0 & 9 & 12.70 & 12.70 & 12.2 & -0.6 & (4,10), (7,8)\\
+office1 & 8 & 11.53 & 11.53 & 3.3 & 3.3 & --\\
+office2 & 9 & 12.65 & 12.65 & 9.1 & 9.1 & --\\
+office3 & 9 & 11.87 & 11.87 & 2.0 & 2.0 & --\\
+office4 & 6 & 13.53 & 13.53 & 4.2 & 4.2 & --\\
+warehouse0 & 5 & 14.53 & 14.53 & 6.3 & 6.3 & --\\
+warehouse1 & 7 & 11.03 & 11.03 & 2.6 & 2.6 & --\\
+warehouse4 & 6 & 12.65 & 10.20 & 3.2 & 20.8 & (0,10)\\
+\midrule mean $\pm$ 95\% CI & & & & $6.0\pm2.7$ & $5.4\pm4.1$ & \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\caption{Concurrent Nav2 execution of every dispatch the policies can produce, slack-verified reachability with interference-aware service points: for each zone served by $\ge2$ robots, candidate points within 3\,m (1.4\,m apart) are assigned so that each later robot's last 10\,m of planned path keeps $\ge1.25$\,m from earlier robots' service points, then offsets are minimized (9 of 18 groups violated this before, none after). Ground-truth pose. Three Nav2 stacks run throughout; robots perceive each other through shared poses. Values are exact expectations over the policy distribution and robot success draws, with Nav2 deciding which legs are on time. Per repetition: 52 dispatches (27 with $\ge$2 robots moving, 8 with 3), 87 legs, 85 on time, 2 aborted, 0 late.}\label{tab:s-exact-verified_sp}\scriptsize
+\begin{tabular}{@{}lrrrrrl@{}}\toprule layout & pairs & $P$ (model) & fixed (Nav2) & gain model (\%) & gain Nav2 (\%) & failed arcs (dock,zone)\\\midrule
+campus0 & 6 & 12.70 & 12.70 & 7.6 & 7.6 & --\\
+campus1 & 9 & 12.70 & 12.70 & 16.1 & 16.1 & --\\
+campus2 & 6 & 14.03 & 14.03 & 2.8 & 2.8 & --\\
+campus3 & 10 & 13.53 & 13.53 & 7.5 & 7.5 & --\\
+campus4 & 3 & 14.37 & 14.37 & 0.5 & 0.5 & --\\
+office0 & 9 & 12.70 & 12.70 & 12.2 & 6.1 & (7,8)\\
+office1 & 8 & 11.53 & 11.53 & 3.3 & 3.3 & --\\
+office2 & 9 & 12.65 & 12.65 & 9.1 & 9.1 & --\\
+office3 & 9 & 11.87 & 11.87 & 2.0 & 2.0 & --\\
+office4 & 6 & 13.53 & 13.53 & 4.2 & 4.2 & --\\
+warehouse0 & 5 & 14.53 & 14.53 & 6.3 & 6.3 & --\\
+warehouse1 & 7 & 11.03 & 11.03 & 2.6 & 2.6 & --\\
+warehouse4 & 6 & 12.65 & 12.65 & 3.2 & 3.2 & --\\
+\midrule mean $\pm$ 95\% CI & & & & $6.0\pm2.7$ & $5.5\pm2.5$ & \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\caption{Concurrent Nav2 execution of every dispatch the policies can produce, slack-verified reachability, interference-aware service points, the realistic perception of the AMCL round, and six kinematic pedestrians (0.25\,m discs, 1\,m/s, random goals, not yielding to robots) seen by the lidar. Three Nav2 stacks run throughout; robots perceive each other through shared poses. Values are exact expectations over the policy distribution and robot success draws, with Nav2 deciding which legs are on time. Per repetition: 52 dispatches (27 with $\ge$2 robots moving, 8 with 3), 87 legs, 84 on time, 3 aborted, 0 late.}\label{tab:s-exact-sp_perc}\scriptsize
+\begin{tabular}{@{}lrrrrrl@{}}\toprule layout & pairs & $P$ (model) & fixed (Nav2) & gain model (\%) & gain Nav2 (\%) & failed arcs (dock,zone)\\\midrule
+campus0 & 6 & 12.70 & 12.70 & 7.6 & -7.2 & (8,11), (10,9)\\
+campus1 & 9 & 12.70 & 12.70 & 16.1 & 16.1 & --\\
+campus2 & 6 & 14.03 & 14.03 & 2.8 & 2.8 & --\\
+campus3 & 10 & 13.53 & 13.53 & 7.5 & 7.5 & --\\
+campus4 & 3 & 14.37 & 14.37 & 0.5 & 0.5 & --\\
+office0 & 9 & 12.70 & 12.70 & 12.2 & 12.2 & --\\
+office1 & 8 & 11.53 & 11.53 & 3.3 & 3.3 & --\\
+office2 & 9 & 12.65 & 12.65 & 9.1 & 9.1 & --\\
+office3 & 9 & 11.87 & 11.87 & 2.0 & 2.0 & --\\
+office4 & 6 & 13.53 & 13.53 & 4.2 & 4.2 & --\\
+warehouse0 & 5 & 14.53 & 14.53 & 6.3 & 6.3 & --\\
+warehouse1 & 7 & 11.03 & 11.03 & 2.6 & 2.6 & --\\
+warehouse4 & 6 & 12.65 & 12.65 & 3.2 & 3.2 & --\\
+\midrule mean $\pm$ 95\% CI & & & & $6.0\pm2.7$ & $4.8\pm3.5$ & \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\caption{Concurrent Nav2 execution of every dispatch the policies can produce, Willow Garage floor plan, slack-verified reachability with the 3.8\,s slack calibrated on the synthetic maps (ground-truth pose, real-time factor 0.5). Three Nav2 stacks run throughout; robots perceive each other through shared poses. Values are exact expectations over the policy distribution and robot success draws, with Nav2 deciding which legs are on time. Per repetition: 8 dispatches (4 with $\ge$2 robots moving, 1 with 3), 13 legs, 5 on time, 0 aborted, 3 late.}\label{tab:s-exact-verified_willow}\scriptsize
+\begin{tabular}{@{}lrrrrrl@{}}\toprule layout & pairs & $P$ (model) & fixed (Nav2) & gain model (\%) & gain Nav2 (\%) & failed arcs (dock,zone)\\\midrule
+willow0 & 8 & 10.70 & 10.70 & 4.8 & -6.3 & (9,7)\\
+willow1 & 1 & 12.47 & 12.47 & 0.0 & 0.0 & --\\
+willow2 & 1 & 12.53 & 12.53 & 0.0 & 0.0 & --\\
+willow3 & 6 & 13.53 & 13.53 & 7.1 & -0.3 & (4,10), (6,10)\\
+willow4 & 4 & 13.53 & 13.53 & 8.1 & 0.0 & (2,8)\\
+\midrule mean $\pm$ 95\% CI & & & & $4.0\pm4.8$ & $-1.3\pm3.5$ & \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\caption{Concurrent Nav2 execution of every dispatch the policies can produce, Willow Garage floor plan, per-building Nav2 calibration (rule fixed before calibration): each of the 85 candidate arcs passing the slack rule was driven alone by Nav2 (the two idle robots parked at the sites farthest from it); an arc was kept only if it succeeded with arrival at least 2.7\,s (the 95th-percentile concurrent delay on the synthetic maps) before its deadline. 38 of 85 arcs were kept (8, 7, 8, 5, 10 per layout); the $q=0.25$ game was re-solved on them. Three Nav2 stacks run throughout; robots perceive each other through shared poses. Values are exact expectations over the policy distribution and robot success draws, with Nav2 deciding which legs are on time. Per repetition: 6 dispatches (2 with $\ge$2 robots moving, 0 with 3), 8 legs, 8 on time, 0 aborted, 0 late.}\label{tab:s-exact-willow_nav_willow}\scriptsize
+\begin{tabular}{@{}lrrrrrl@{}}\toprule layout & pairs & $P$ (model) & fixed (Nav2) & gain model (\%) & gain Nav2 (\%) & failed arcs (dock,zone)\\\midrule
+willow0 & 4 & 8.95 & 8.95 & 1.8 & 1.8 & --\\
+willow1 & 1 & 11.22 & 11.22 & 0.0 & 0.0 & --\\
+willow2 & 10 & 9.33 & 9.33 & 4.6 & 4.6 & --\\
+willow3 & 1 & 11.53 & 11.53 & 0.0 & 0.0 & --\\
+willow4 & 1 & 11.53 & 11.53 & 0.0 & 0.0 & --\\
+\midrule mean $\pm$ 95\% CI & & & & $1.3\pm2.5$ & $1.3\pm2.5$ & \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\caption{Camera-based leakage: gain over best fixed staging (\%) under configuration-dependent $q_d$ for the geometry-aware optimum, the optimum for the mean $\bar q$, and the concealed optimum $x^0$; 1, 2 or 4 cameras (20\,m line-of-sight range, detection probability 0.5 per shift). Last columns: closed loop, two cameras, 1000 paired shifts.}\label{tab:s-cam}\scriptsize
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}\toprule & \multicolumn{3}{c}{1 camera} & \multicolumn{3}{c}{2 cameras} & \multicolumn{3}{c}{4 cameras} & \multicolumn{2}{c}{closed loop}\\ layout & geo & $\bar q$ & $x^0$ & geo & $\bar q$ & $x^0$ & geo & $\bar q$ & $x^0$ & geo & $\bar q$\\\midrule
+campus 0 & 16.0 & 16.0 & 16.0 & 16.0 & 7.6 & 10.3 & 16.0 & 14.3 & 15.8 & 12.3 & 6.2\\
+campus 1 & 21.4 & 13.6 & 17.7 & 16.1 & 11.0 & 6.8 & 16.5 & 9.2 & 3.9 & 11.3 & 7.2\\
+campus 2 & 6.0 & -1.5 & -0.2 & 6.4 & 6.4 & 2.7 & 0.1 & 0.0 & -7.8 & 4.4 & 6.5\\
+campus 3 & 4.5 & -0.8 & -3.5 & 8.6 & 8.6 & 8.6 & 4.5 & 2.4 & -1.5 & 8.8 & 8.8\\
+campus 4 & 7.1 & 7.1 & 5.0 & 1.4 & 1.4 & 0.2 & 7.4 & 7.1 & 7.4 & -2.4 & -2.1\\
+office 0 & 10.2 & 10.2 & 10.2 & 10.2 & 10.2 & 10.2 & 10.2 & 10.2 & 10.2 & 10.7 & 10.7\\
+office 1 & 6.9 & 6.9 & 3.2 & 6.9 & 6.9 & 6.9 & 5.2 & 1.4 & -5.1 & 4.5 & 3.9\\
+office 2 & 14.4 & 8.8 & 8.1 & 15.6 & 15.6 & 15.6 & 15.6 & 15.6 & 15.6 & 14.1 & 14.1\\
+office 3 & 11.3 & 11.3 & 11.3 & 11.3 & 11.3 & 11.3 & 11.3 & 11.3 & 5.3 & 4.7 & 4.7\\
+office 4 & 5.5 & 2.0 & 2.0 & 7.7 & 0.7 & 0.7 & 6.7 & 6.3 & 6.3 & 3.0 & -1.7\\
+warehouse 0 & 4.3 & 0.5 & 1.3 & 4.3 & 1.8 & -0.4 & 4.3 & -1.7 & -0.9 & 13.4 & 3.5\\
+warehouse 1 & 11.6 & 11.6 & 11.6 & 11.6 & 8.5 & 4.3 & 8.7 & 4.9 & 3.0 & 6.8 & 6.1\\
+warehouse 2 & 20.9 & 20.9 & 20.9 & 20.9 & 20.9 & 20.9 & 13.8 & 5.1 & 5.5 & 15.2 & 15.2\\
+warehouse 3 & 4.6 & 4.6 & 4.6 & 4.6 & 4.6 & 4.6 & 4.6 & 4.6 & 4.6 & 0.9 & 0.9\\
+warehouse 4 & 14.8 & 14.8 & 14.8 & 14.8 & 14.8 & 14.8 & 14.8 & 14.8 & 14.8 & 13.3 & 12.5\\
+\bottomrule\end{tabular}\end{table}

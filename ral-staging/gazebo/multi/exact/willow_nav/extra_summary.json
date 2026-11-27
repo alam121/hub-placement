@@ -1,0 +1,42 @@
+{
+ "mode": "willow_nav",
+ "layouts": [
+  "willow0",
+  "willow1",
+  "willow2",
+  "willow3",
+  "willow4"
+ ],
+ "legs": 8,
+ "status": {
+  "succeeded": 8
+ },
+ "on_time": 8,
+ "late": 0,
+ "arrival_minus_model": {
+  "mean": 1.172488698022422,
+  "p95": 1.4385048583502575,
+  "max": 1.4581048583502585
+ },
+ "shared_zone_delay": {
+  "n": 2,
+  "p95": 1.273478502738584,
+  "max": 1.3334680169035584
+ },
+ "loc_err": {
+  "n": 0,
+  "mean": null,
+  "p95": null,
+  "max": null
+ },
+ "min_ped_dist": {
+  "n": 0,
+  "min": null,
+  "p05": null
+ },
+ "min_wall_clearance": {
+  "n": 6,
+  "min": 0.316227766016838
+ },
+ "min_robot_dist": 2.26137197048944
+}

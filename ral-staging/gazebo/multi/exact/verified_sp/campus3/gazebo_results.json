@@ -1,0 +1,212 @@
+[
+ {
+  "pair": 0,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 1,
+    "zone": 5,
+    "status": "succeeded",
+    "arrival": 9.364,
+    "model_time": 8.43790283299492,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   },
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 18.22,
+    "model_time": 17.98037516565143,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 17.214116825126094,
+  "concurrent": true,
+  "overlap_s": 9.364,
+  "wall_s": 36.75423884391785,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 1,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 2,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 1,
+    "zone": 5,
+    "status": "succeeded",
+    "arrival": 9.396,
+    "model_time": 8.43790283299492,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   },
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 18.22,
+    "model_time": 17.98037516565143,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 17.200823396303242,
+  "concurrent": true,
+  "overlap_s": 9.396,
+  "wall_s": 36.748420000076294,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 3,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 4,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 18.224000000000004,
+    "model_time": 17.98037516565143,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 36.34556369077057,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 36.75228810310364,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 5,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 18.251999999999995,
+    "model_time": 17.98037516565143,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 36.34556369077057,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 36.79621887207031,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 6,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 1,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 18.244,
+    "model_time": 17.98037516565143,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 18.95743956119362,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 36.79296875,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 7,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 8,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 4,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 16.256,
+    "model_time": 14.990187582825714,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   },
+   {
+    "robot": 1,
+    "dock": 9,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 14.207999999999998,
+    "model_time": 12.647041832318097,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   },
+   {
+    "robot": 2,
+    "dock": 10,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 10.116000000000014,
+    "model_time": 9.885618083164127,
+    "deadline": 23.510120241040603,
+    "on_time": true,
+    "loc_err": null
+   }
+  ],
+  "min_pair_dist": 1.1459344830090132,
+  "concurrent": true,
+  "overlap_s": 14.207999999999998,
+  "wall_s": 32.94912505149841,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 9,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ }
+]

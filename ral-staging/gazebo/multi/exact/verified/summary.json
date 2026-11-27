@@ -30,6 +30,20 @@
   "layouts_model_positive": 14,
   "layouts_realized_eq_model": 12,
   "mean_P": 12.85877344877345,
+  "fixed_fail_layouts": [
+   "warehouse4"
+  ],
+  "model_gain_excl_fixed_fail": [
+   5.406074339365797,
+   2.6983984933128
+  ],
+  "realized_gain_excl_fixed_fail": [
+   3.7939063973199927,
+   1.8693895978839312
+  ],
+  "median_model_gain": 3.3480422937800287,
+  "median_realized_gain": 3.348042293780029,
+  "rep_gain_spread_max": 0.0,
   "mean_realized_fixed": 12.695440115440114
  },
  "layouts": [

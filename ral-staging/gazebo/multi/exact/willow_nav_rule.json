@@ -1,0 +1,2 @@
+{"written": "2026-11-27T18:31:59+03:00", "written_before_calibration_results": true,
+ "rule": "Willow reachability from single-robot Nav2 legs: keep arc (i,j) iff it passes the model slack rule (>= 3.82 s) AND the single-robot Nav2 leg succeeded with arrival <= deadline - 2.7 s (2.7 s = 95th-percentile concurrent delay for distinct zones in the synthetic model-reachability round). Then re-solve the q=0.25 game and run every dispatch concurrently, ground-truth pose, RTF 0.5."}

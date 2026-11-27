@@ -53,25 +53,41 @@ cd paper && latexmk -pdf main.tex
 Gazebo/Nav2 (ROS 2 Jazzy, Gazebo Harmonic): see `gazebo/README.md`.
 Single-threaded NumPy/SciPy (HiGHS); all seeds are fixed in the scripts.
 
-## Concurrent multi-robot Nav2 study (Table IV; Supp. Tables S13-S15)
+## Concurrent multi-robot Nav2 study (Table IV, Fig. 5; Supp. Tables S13-S20)
 
 `gazebo/multi/` runs every (configuration, attack) pair that the leakage-aware policy (q = 0.25) or the best fixed staging can produce,
-with three namespaced Nav2 stacks running throughout and robots perceiving each other through shared poses (`fleet_scan.py`).
+with three namespaced Nav2 stacks running throughout. Values are exact expectations over the policy distribution.
 
 ```bash
-python3 gazebo/multi/setup_exact.py <warehouse|office|campus> <layout> <model|verified|verified2> 0.5
-gazebo/multi/run_batch.sh <model|verified|verified2> warehouse0 office1 ...
-python3 gazebo/multi/analyze_exact.py <model|verified|verified2>
+python3 gazebo/multi/setup_exact.py <warehouse|office|campus|willow> <layout> <round> 0.5
+gazebo/multi/run_batch.sh <round> warehouse0 office1 ...
+python3 gazebo/multi/analyze_exact.py <round> [layouts]     # exact planned vs realized value
+python3 gazebo/multi/analyze_extra.py <round> [layouts]     # on-time, delays, localization error, clearances
 ```
 
-- `model`: the paper's grid reachability.
-- `verified`: drops arcs with slack below 3.8 s (95th-percentile single-robot error, fixed in advance).
-- `verified2`: additionally requires 9.66 s slack for zones served by two or more robots (`exact/shared_margin.json`).
+Rounds (`gazebo/multi/exact/<round>/`):
+- `model`: the paper's grid reachability (ground-truth pose; robots see each other via `fleet_scan.py`).
+- `verified`, `verified_all` (3 repetitions), `verified_rep`: drop arcs with slack below 3.8 s (95th-percentile single-robot error, fixed in advance).
+- `verified2`: additionally 9.66 s slack for shared zones (superseded by service points).
+- `verified_sp`: interference-aware service points for zones served by >= 2 robots (`make_sp.py`; `exact/verified_sp_service_points.json`).
+- `perc`: realistic perception (`make_perc.py`, `sensor_sim.py`): AMCL per robot on a simulated 2-D lidar (180 beams, 0.1-30 m,
+  2 cm noise, 1% dropouts) and drifting body-frame wheel odometry (~3.6% of distance); costmaps from the lidar only; RTF 0.4.
+  AMCL is re-initialized at the start pose of each dispatch.
+- `sp_perc`: service points + realistic perception + 6 kinematic pedestrians (`sensor_sim.py <dir> 6`, run via `run_perc.sh`).
+- Willow Garage building: `verified/willow*` (synthetic-calibrated 3.8 s slack; `summary_willow.json`), `willow_cal/` (single-robot Nav2
+  calibration of all 85 candidate arcs, `make_willow_cal.py`), `willow_nav/` (re-solved on the 38 arcs kept by the rule in
+  `exact/willow_nav_rule.json`, fixed before calibration). Walls are one mesh (`wall_mesh.py`).
+- `table_rows.py` produces Table IV; `core/figures_rev4.py` produces Fig. 5.
 - `gazebo/cleanup.sh` stops all simulator and ROS processes. Its patterns are anchored to full executable paths, so it never matches the calling shell.
-- Raw per-dispatch results are `exact/<round>/<layout>/gazebo_results.json`; per-round summaries are `exact/<round>/summary.json`.
+- Raw per-dispatch results are `exact/<round>/<layout>/gazebo_results.json`; per-round summaries are `exact/<round>/summary*.json` and `extra_summary.json`.
+
+## Camera-based leakage (Supp. Table S21)
+
+`core/camera_study.py` places 1, 2 or 4 cameras (20 m line-of-sight range, detection probability 0.5) and solves the configuration-dependent
+leakage LP; outputs `core/camera_study.json` and `core/camera_closed_loop.json`.
 
 ## Real floor plan (Supp. Table S12)
 
 `realmaps/willow-full.pgm` is the Willow Garage office map distributed with `stage_ros` (BSD licence; https://github.com/ros-simulation/stage_ros).
 `realmaps/willow_fine.py` builds the 0.1 m geometry and the robot-radius-inflated planning grid. `core/willow_study.py` runs the exact model and the closed-loop simulation.
-`gazebo/multi/exact/willow_pilot_dispatch.json` is the Nav2 pilot dispatch on this map that aborted or ran 3x slower than the model, which is why the map is evaluated in simulation only.
+`gazebo/multi/exact/willow_pilot_dispatch.json` is the Nav2 pilot dispatch on this map that aborted or ran 3x slower than the model, the motivation for the per-building calibration rounds above.

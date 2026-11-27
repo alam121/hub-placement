@@ -1,0 +1,190 @@
+[
+ {
+  "pair": 0,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 0,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 20.711999999999996,
+    "model_time": 17.60947570824873,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.5854144677326443
+   },
+   {
+    "robot": 1,
+    "dock": 1,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 9.388,
+    "model_time": 8.43790283299492,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.32841011181259844
+   },
+   {
+    "robot": 2,
+    "dock": 3,
+    "zone": 11,
+    "status": "succeeded",
+    "arrival": 8.235999999999999,
+    "model_time": 6.552284749830793,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.2736722742787601
+   }
+  ],
+  "min_pair_dist": 1.0877277198465334,
+  "concurrent": true,
+  "overlap_s": 9.388,
+  "wall_s": 52.199153423309326,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 1,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 2,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 0,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 28.244,
+    "model_time": 17.60947570824873,
+    "deadline": 25.178749391142127,
+    "on_time": false,
+    "loc_err": 0.4428653667412897
+   },
+   {
+    "robot": 1,
+    "dock": 1,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 8.880000000000003,
+    "model_time": 8.43790283299492,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.4283526211088866
+   },
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 11,
+    "status": "succeeded",
+    "arrival": 15.120000000000005,
+    "model_time": 13.771236166328253,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.5385193238829039
+   }
+  ],
+  "min_pair_dist": 1.8502759304785894,
+  "concurrent": true,
+  "overlap_s": 15.120000000000005,
+  "wall_s": 71.35108876228333,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 3,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 13.400000000000006,
+    "model_time": 11.495093791412856,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.8182755228464683
+   }
+  ],
+  "min_pair_dist": 9.819239551121868,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 33.761311531066895,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 4,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 1,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 16.939999999999998,
+    "model_time": 8.43790283299492,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.4146917005675119
+   },
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 12.855999999999995,
+    "model_time": 11.495093791412856,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.6702090033099092
+   }
+  ],
+  "min_pair_dist": 1.433525172513158,
+  "concurrent": true,
+  "overlap_s": 12.855999999999995,
+  "wall_s": 42.760605335235596,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 5,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 0,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 28.72399999999999,
+    "model_time": 17.60947570824873,
+    "deadline": 25.178749391142127,
+    "on_time": false,
+    "loc_err": 0.548064198813384
+   },
+   {
+    "robot": 2,
+    "dock": 7,
+    "zone": 10,
+    "status": "succeeded",
+    "arrival": 12.616,
+    "model_time": 11.495093791412856,
+    "deadline": 25.178749391142127,
+    "on_time": true,
+    "loc_err": 0.7771625773074353
+   }
+  ],
+  "min_pair_dist": 0.9190143803726477,
+  "concurrent": true,
+  "overlap_s": 12.616,
+  "wall_s": 72.33159399032593,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ }
+]

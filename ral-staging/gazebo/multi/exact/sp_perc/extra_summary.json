@@ -1,0 +1,51 @@
+{
+ "mode": "sp_perc",
+ "layouts": [
+  "campus0",
+  "campus1",
+  "campus2",
+  "campus3",
+  "campus4",
+  "office0",
+  "office1",
+  "office2",
+  "office3",
+  "office4",
+  "warehouse0",
+  "warehouse1",
+  "warehouse4"
+ ],
+ "legs": 87,
+ "status": {
+  "succeeded": 84,
+  "aborted": 3
+ },
+ "on_time": 84,
+ "late": 0,
+ "arrival_minus_model": {
+  "mean": 1.4696416861060793,
+  "p95": 3.724343827671321,
+  "max": 7.45809716700508
+ },
+ "shared_zone_delay": {
+  "n": 40,
+  "p95": 2.9571871127453484,
+  "max": 7.45809716700508
+ },
+ "loc_err": {
+  "n": 87,
+  "mean": 0.40165766220816335,
+  "p95": 0.745831228940163,
+  "max": 5.340213848629047
+ },
+ "min_ped_dist": {
+  "n": 52,
+  "min": 0.5283603034860086,
+  "p05": 2.005193373445948
+ },
+ "min_wall_clearance": {
+  "n": 0,
+  "min": null
+ },
+ "min_robot_dist": 1.1718341474666225
+}

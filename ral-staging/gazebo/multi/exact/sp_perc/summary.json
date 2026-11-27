@@ -1,0 +1,1506 @@
+{
+ "summary": {
+  "mode": "sp_perc",
+  "layouts": 13,
+  "dispatches": 52,
+  "concurrent_dispatches": 27,
+  "concurrent_3": 8,
+  "overlap_s_total": 339.628,
+  "legs": 87,
+  "legs_concurrent": 62,
+  "succeeded": 84,
+  "aborted": 3,
+  "timeout": 0,
+  "late": 0,
+  "on_time": 84,
+  "arr_err_mean": 1.4696416861060793,
+  "arr_err_p95": 3.724343827671321,
+  "arr_err_conc_mean": 1.5106523408276968,
+  "min_inter_robot": 1.1718341474666225,
+  "arr_err_shared_p95": null,
+  "model_gain": [
+   5.951332394184143,
+   2.7051271768706253
+  ],
+  "realized_gain": [
+   4.815547353112327,
+   3.4639256243741547
+  ],
+  "layouts_realized_positive": 12,
+  "layouts_model_positive": 13,
+  "layouts_realized_eq_model": 12,
+  "mean_P": 12.909029859029859,
+  "fixed_fail_layouts": [],
+  "model_gain_excl_fixed_fail": [
+   5.951332394184143,
+   2.7051271768706253
+  ],
+  "realized_gain_excl_fixed_fail": [
+   4.815547353112327,
+   3.4639256243741547
+  ],
+  "median_model_gain": 4.243546435170212,
+  "median_realized_gain": 3.348042293780029,
+  "rep_gain_spread_max": 0.0,
+  "mean_realized_fixed": 12.909029859029859
+ },
+ "layouts": [
+  {
+   "layout": "campus0",
+   "pairs": 6,
+   "reps": 1,
+   "P": 12.69877344877345,
+   "Vx": 13.658416305916303,
+   "model_gain": 7.556972813272319,
+   "realized_la": [
+    11.783416305916306
+   ],
+   "realized_fixed": [
+    12.69877344877345
+   ],
+   "realized_gain": [
+    -7.208232720661347
+   ]
+  },
+  {
+   "layout": "campus1",
+   "pairs": 9,
+   "reps": 1,
+   "P": 12.69877344877345,
+   "Vx": 14.737597549842446,
+   "model_gain": 16.055283679904715,
+   "realized_la": [
+    14.737597549842448
+   ],
+   "realized_fixed": [
+    12.69877344877345
+   ],
+   "realized_gain": [
+    16.05528367990473
+   ]
+  },
+  {
+   "layout": "campus2",
+   "pairs": 6,
+   "reps": 1,
+   "P": 14.03210678210678,
+   "Vx": 14.418520423470918,
+   "model_gain": 2.7537820753821385,
+   "realized_la": [
+    14.41852042347092
+   ],
+   "realized_fixed": [
+    14.032106782106782
+   ],
+   "realized_gain": [
+    2.7537820753821385
+   ]
+  },
+  {
+   "layout": "campus3",
+   "pairs": 10,
+   "reps": 1,
+   "P": 13.532106782106784,
+   "Vx": 14.546876267525308,
+   "model_gain": 7.4989763364883615,
+   "realized_la": [
+    14.54687626752531
+   ],
+   "realized_fixed": [
+    13.532106782106782
+   ],
+   "realized_gain": [
+    7.498976336488387
+   ]
+  },
+  {
+   "layout": "campus4",
+   "pairs": 3,
+   "reps": 1,
+   "P": 14.365440115440114,
+   "Vx": 14.436484662291113,
+   "model_gain": 0.4945518291127012,
+   "realized_la": [
+    14.436484662291114
+   ],
+   "realized_fixed": [
+    14.365440115440116
+   ],
+   "realized_gain": [
+    0.4945518291127011
+   ]
+  },
+  {
+   "layout": "office0",
+   "pairs": 9,
+   "reps": 1,
+   "P": 12.698773448773448,
+   "Vx": 14.249154628003703,
+   "model_gain": 12.208904942547848,
+   "realized_la": [
+    14.249154628003705
+   ],
+   "realized_fixed": [
+    12.69877344877345
+   ],
+   "realized_gain": [
+    12.208904942547846
+   ]
+  },
+  {
+   "layout": "office1",
+   "pairs": 8,
+   "reps": 1,
+   "P": 11.532106782106784,
+   "Vx": 11.918206594535594,
+   "model_gain": 3.3480422937800287,
+   "realized_la": [
+    11.918206594535592
+   ],
+   "realized_fixed": [
+    11.532106782106782
+   ],
+   "realized_gain": [
+    3.348042293780029
+   ]
+  },
+  {
+   "layout": "office2",
+   "pairs": 9,
+   "reps": 1,
+   "P": 12.648773448773449,
+   "Vx": 13.798469755867714,
+   "model_gain": 9.089389668891187,
+   "realized_la": [
+    13.798469755867714
+   ],
+   "realized_fixed": [
+    12.648773448773449
+   ],
+   "realized_gain": [
+    9.089389668891187
+   ]
+  },
+  {
+   "layout": "office3",
+   "pairs": 9,
+   "reps": 1,
+   "P": 11.865440115440114,
+   "Vx": 12.10516987600958,
+   "model_gain": 2.0204034425786963,
+   "realized_la": [
+    12.105169876009583
+   ],
+   "realized_fixed": [
+    11.865440115440116
+   ],
+   "realized_gain": [
+    2.020403442578711
+   ]
+  },
+  {
+   "layout": "office4",
+   "pairs": 6,
+   "reps": 1,
+   "P": 13.532106782106782,
+   "Vx": 14.1063480170623,
+   "model_gain": 4.243546435170212,
+   "realized_la": [
+    14.106348017062304
+   ],
+   "realized_fixed": [
+    13.532106782106782
+   ],
+   "realized_gain": [
+    4.243546435170238
+   ]
+  },
+  {
+   "layout": "warehouse0",
+   "pairs": 5,
+   "reps": 1,
+   "P": 14.532106782106782,
+   "Vx": 15.454643033449425,
+   "model_gain": 6.348262266270655,
+   "realized_la": [
+    15.454643033449424
+   ],
+   "realized_fixed": [
+    14.532106782106782
+   ],
+   "realized_gain": [
+    6.348262266270643
+   ]
+  },
+  {
+   "layout": "warehouse1",
+   "pairs": 7,
+   "reps": 1,
+   "P": 11.032106782106784,
+   "Vx": 11.31753762110905,
+   "model_gain": 2.5872740777420065,
+   "realized_la": [
+    11.317537621109048
+   ],
+   "realized_fixed": [
+    11.032106782106782
+   ],
+   "realized_gain": [
+    2.587274077742007
+   ]
+  },
+  {
+   "layout": "warehouse4",
+   "pairs": 6,
+   "reps": 1,
+   "P": 12.648773448773449,
+   "Vx": 13.04871897086826,
+   "model_gain": 3.161931263252987,
+   "realized_la": [
+    13.048718970868258
+   ],
+   "realized_fixed": [
+    12.648773448773449
+   ],
+   "realized_gain": [
+    3.161931263252973
+   ]
+  }
+ ],
+ "failed_arcs": {
+  "campus0": [
+   [
+    8,
+    11
+   ],
+   [
+    8,
+    11
+   ],
+   [
+    10,
+    9
+   ]
+  ]
+ },
+ "legs": [
+  {
+   "layout": "campus0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 1,
+   "zone": 0,
+   "status": "succeeded",
+   "arrival": 13.551999999999998,
+   "model_time": 12.209138999323175,
+   "deadline": 25.432015382690345,
+   "on_time": true,
+   "loc_err": 0.7654519911396409
+  },
+  {
+   "layout": "campus0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 3,
+   "zone": 0,
+   "status": "succeeded",
+   "arrival": 11.74,
+   "model_time": 10.209138999323175,
+   "deadline": 25.432015382690345,
+   "on_time": true,
+   "loc_err": 0.39177060542257636
+  },
+  {
+   "layout": "campus0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 6,
+   "zone": 0,
+   "status": "succeeded",
+   "arrival": 20.268,
+   "model_time": 19.522847498307943,
+   "deadline": 25.432015382690345,
+   "on_time": true,
+   "loc_err": 0.7818052519750442
+  },
+  {
+   "layout": "campus0",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 11,
+   "status": "aborted",
+   "arrival": 49.00399999999999,
+   "model_time": 16.094757082487302,
+   "deadline": 25.432015382690345,
+   "on_time": false,
+   "loc_err": 5.340213848629047
+  },
+  {
+   "layout": "campus0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 8,
+   "zone": 11,
+   "status": "aborted",
+   "arrival": 33.152,
+   "model_time": 16.094757082487302,
+   "deadline": 25.432015382690345,
+   "on_time": false,
+   "loc_err": 0.621353077304821
+  },
+  {
+   "layout": "campus0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 9,
+   "status": "aborted",
+   "arrival": 23.61200000000001,
+   "model_time": 16.6470418323181,
+   "deadline": 25.432015382690345,
+   "on_time": false,
+   "loc_err": 0.00719764425122335
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 1,
+   "zone": 5,
+   "status": "succeeded",
+   "arrival": 8.803999999999998,
+   "model_time": 6.599663291074445,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.49060179510334284
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 1,
+   "dock": 2,
+   "zone": 11,
+   "status": "succeeded",
+   "arrival": 10.311999999999998,
+   "model_time": 10.82842712474619,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.45625506723929365
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 5,
+   "zone": 11,
+   "status": "succeeded",
+   "arrival": 10.451999999999998,
+   "model_time": 7.495093791412856,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.7761703834507544
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 1,
+   "dock": 2,
+   "zone": 11,
+   "status": "succeeded",
+   "arrival": 10.256000000000004,
+   "model_time": 10.82842712474619,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.34429020061439514
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 5,
+   "zone": 11,
+   "status": "succeeded",
+   "arrival": 9.224,
+   "model_time": 7.495093791412856,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.39365851360287285
+  },
+  {
+   "layout": "campus1",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 5,
+   "status": "succeeded",
+   "arrival": 19.31199999999999,
+   "model_time": 18.990187582825715,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.4397059219435208
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 1,
+   "dock": 6,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 13.592000000000013,
+   "model_time": 11.428090415820636,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.3143869491164459
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 6.112000000000009,
+   "model_time": 5.885618083164126,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.11881431361281845
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 6,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 13.327999999999989,
+   "model_time": 11.428090415820636,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.2636488172482554
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 8,
+   "zone": 5,
+   "status": "succeeded",
+   "arrival": 19.10799999999999,
+   "model_time": 18.990187582825715,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.36793235237731314
+  },
+  {
+   "layout": "campus1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 6.227999999999994,
+   "model_time": 5.885618083164126,
+   "deadline": 23.902270307301166,
+   "on_time": true,
+   "loc_err": 0.27952649159914844
+  },
+  {
+   "layout": "campus2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 0,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 5.98,
+   "model_time": 5.6094757082487305,
+   "deadline": 24.665993248815553,
+   "on_time": true,
+   "loc_err": 0.13744151818333647
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 1,
+   "zone": 5,
+   "status": "succeeded",
+   "arrival": 9.088000000000001,
+   "model_time": 8.43790283299492,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.3675042608543468
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 18.304000000000002,
+   "model_time": 17.98037516565143,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.5502168400286945
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 1,
+   "zone": 5,
+   "status": "succeeded",
+   "arrival": 8.979999999999997,
+   "model_time": 8.43790283299492,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.5021180752904145
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 17.756,
+   "model_time": 17.98037516565143,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.49508074479629066
+  },
+  {
+   "layout": "campus3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 18.060000000000002,
+   "model_time": 17.98037516565143,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.46029774076235835
+  },
+  {
+   "layout": "campus3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 17.976,
+   "model_time": 17.98037516565143,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.7000494504747138
+  },
+  {
+   "layout": "campus3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 18.164,
+   "model_time": 17.98037516565143,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.510758578841588
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 4,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 17.19999999999999,
+   "model_time": 14.990187582825714,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.42458975379395075
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 1,
+   "dock": 9,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 14.204000000000008,
+   "model_time": 12.647041832318097,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.054730156076631786
+  },
+  {
+   "layout": "campus3",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 10.307999999999993,
+   "model_time": 9.885618083164127,
+   "deadline": 23.510120241040603,
+   "on_time": true,
+   "loc_err": 0.4277326123783837
+  },
+  {
+   "layout": "campus4",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 19.616,
+   "model_time": 16.2761423749154,
+   "deadline": 23.119595949289334,
+   "on_time": true,
+   "loc_err": 0.47202424824011596
+  },
+  {
+   "layout": "campus4",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 4,
+   "zone": 5,
+   "status": "succeeded",
+   "arrival": 12.788000000000004,
+   "model_time": 13.266329957741112,
+   "deadline": 23.119595949289334,
+   "on_time": true,
+   "loc_err": 0.18657081040830045
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 7,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 13.911999999999999,
+   "model_time": 8.714045207910317,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.3325050307443953
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 11,
+   "zone": 6,
+   "status": "succeeded",
+   "arrival": 14.988,
+   "model_time": 13.037566124069366,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.3938111182768305
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 3,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 19.46,
+   "model_time": 18.142135623730955,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.28211031822918364
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 1,
+   "dock": 4,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 20.192,
+   "model_time": 19.26632995774111,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.37601400796242446
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 11,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 14.576,
+   "model_time": 13.589850873900161,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.408058126707502
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 7,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 15.627999999999993,
+   "model_time": 8.714045207910317,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.23935405895011114
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 11,
+   "zone": 6,
+   "status": "succeeded",
+   "arrival": 14.963999999999992,
+   "model_time": 13.037566124069366,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.38362294939194264
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 10,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 7.951999999999998,
+   "model_time": 6.2761423749153975,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.5565836018121014
+  },
+  {
+   "layout": "office0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 11,
+   "zone": 6,
+   "status": "succeeded",
+   "arrival": 15.332000000000008,
+   "model_time": 13.037566124069366,
+   "deadline": 24.41665222413704,
+   "on_time": true,
+   "loc_err": 0.4889328488080138
+  },
+  {
+   "layout": "office1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 1,
+   "zone": 6,
+   "status": "succeeded",
+   "arrival": 16.964,
+   "model_time": 17.313708498984763,
+   "deadline": 27.73103414097291,
+   "on_time": true,
+   "loc_err": 0.32097916749857613
+  },
+  {
+   "layout": "office1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 4,
+   "zone": 1,
+   "status": "succeeded",
+   "arrival": 20.340000000000003,
+   "model_time": 19.08494466531302,
+   "deadline": 27.73103414097291,
+   "on_time": true,
+   "loc_err": 0.2346009680215115
+  },
+  {
+   "layout": "office1",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 25.308,
+   "model_time": 23.24670512339254,
+   "deadline": 27.73103414097291,
+   "on_time": true,
+   "loc_err": 0.27214527914894576
+  },
+  {
+   "layout": "office1",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 2,
+   "zone": 6,
+   "status": "succeeded",
+   "arrival": 20.5,
+   "model_time": 18.142135623730955,
+   "deadline": 27.73103414097291,
+   "on_time": true,
+   "loc_err": 0.18382447167809546
+  },
+  {
+   "layout": "office1",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 3,
+   "status": "succeeded",
+   "arrival": 18.632000000000005,
+   "model_time": 18.599663291074446,
+   "deadline": 27.73103414097291,
+   "on_time": true,
+   "loc_err": 0.09778815928260007
+  },
+  {
+   "layout": "office1",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 4,
+   "zone": 1,
+   "status": "succeeded",
+   "arrival": 20.331999999999994,
+   "model_time": 19.08494466531302,
+   "deadline": 27.73103414097291,
+   "on_time": true,
+   "loc_err": 0.13821974396609008
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 4,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 15.476,
+   "model_time": 14.599663291074444,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.25316478415114513
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.4,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.3774705998887941
+  },
+  {
+   "layout": "office2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.424,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.29154452206689124
+  },
+  {
+   "layout": "office2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.08,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.4633829141108585
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 7,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 15.340000000000003,
+   "model_time": 13.428090415820636,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.27227418362682826
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.504000000000005,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.27905732774938474
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 4,
+   "zone": 9,
+   "status": "succeeded",
+   "arrival": 15.451999999999998,
+   "model_time": 14.599663291074444,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.22647363187642677
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.379999999999995,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.31965443801320254
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 5,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 7.147999999999996,
+   "model_time": 5.656854249492381,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.2950772866712514
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.208,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.2056402619060842
+  },
+  {
+   "layout": "office2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.28800000000001,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.3589168913327521
+  },
+  {
+   "layout": "office2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 17.304000000000002,
+   "model_time": 15.704232790736034,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.3136992821556092
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 5,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 7.191999999999979,
+   "model_time": 5.656854249492381,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.3283949666029247
+  },
+  {
+   "layout": "office2",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 7,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 14.24799999999999,
+   "model_time": 13.428090415820636,
+   "deadline": 23.79018758282571,
+   "on_time": true,
+   "loc_err": 0.039809428362837504
+  },
+  {
+   "layout": "office3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 3,
+   "zone": 1,
+   "status": "succeeded",
+   "arrival": 11.443999999999999,
+   "model_time": 11.218951416497461,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.13085228405173455
+  },
+  {
+   "layout": "office3",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 1,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 6.591999999999999,
+   "model_time": 6.2761423749153975,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.05533898561586045
+  },
+  {
+   "layout": "office3",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 1,
+   "dock": 5,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 11.463999999999999,
+   "model_time": 11.885618083164127,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.08944901247036487
+  },
+  {
+   "layout": "office3",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 11.628,
+   "model_time": 10.875805665989843,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.2659324809593
+  },
+  {
+   "layout": "office3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 8,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 14.668,
+   "model_time": 10.875805665989843,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.0933917392262157
+  },
+  {
+   "layout": "office3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 1,
+   "status": "succeeded",
+   "arrival": 12.780000000000001,
+   "model_time": 10.047378541243651,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.24371523424038283
+  },
+  {
+   "layout": "office3",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 10,
+   "zone": 1,
+   "status": "succeeded",
+   "arrival": 12.035999999999987,
+   "model_time": 10.047378541243651,
+   "deadline": 20.458480024001688,
+   "on_time": true,
+   "loc_err": 0.23287734388490605
+  },
+  {
+   "layout": "office4",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 13.852,
+   "model_time": 12.875805665989843,
+   "deadline": 19.921221723798638,
+   "on_time": true,
+   "loc_err": 0.41189681413893237
+  },
+  {
+   "layout": "office4",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 13.967999999999996,
+   "model_time": 12.875805665989843,
+   "deadline": 19.921221723798638,
+   "on_time": true,
+   "loc_err": 0.48447132492278655
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 5,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 11.576,
+   "model_time": 9.60947570824873,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.22942547444577954
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 11,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 13.896,
+   "model_time": 14.047378541243651,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.2286169725774666
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 11,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 14.512,
+   "model_time": 14.047378541243651,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.33846496052444397
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 5,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 11.587999999999994,
+   "model_time": 9.60947570824873,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.08331350220866844
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 11,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 14.043999999999997,
+   "model_time": 14.047378541243651,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.337495395905098
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 5,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 11.483999999999995,
+   "model_time": 9.60947570824873,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.1294049288130159
+  },
+  {
+   "layout": "warehouse0",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 11,
+   "zone": 8,
+   "status": "succeeded",
+   "arrival": 13.864000000000004,
+   "model_time": 14.047378541243651,
+   "deadline": 22.097056274847716,
+   "on_time": true,
+   "loc_err": 0.2472434389983767
+  },
+  {
+   "layout": "warehouse1",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 3,
+   "status": "succeeded",
+   "arrival": 23.872,
+   "model_time": 20.0,
+   "deadline": 24.672217408045675,
+   "on_time": true,
+   "loc_err": 0.34269359603625194
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 0,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 20.376,
+   "model_time": 17.60947570824873,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.35356096734484116
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 1,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 10.032,
+   "model_time": 8.43790283299492,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.35157214857990843
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 3,
+   "zone": 11,
+   "status": "succeeded",
+   "arrival": 8.472000000000001,
+   "model_time": 6.552284749830793,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.22784525710722833
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 0,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 20.571999999999996,
+   "model_time": 17.60947570824873,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.5317404854509503
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 1,
+   "dock": 1,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 11.112000000000002,
+   "model_time": 8.43790283299492,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.2479273158073482
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 11,
+   "status": "succeeded",
+   "arrival": 15.332,
+   "model_time": 13.771236166328253,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.4421462525665923
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 13.372,
+   "model_time": 11.495093791412856,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.9645367274426104
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 1,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 15.896,
+   "model_time": 8.43790283299492,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.2743861364201115
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 12.724000000000004,
+   "model_time": 11.495093791412856,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.4730219597107479
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 1.4142135623730951,
+   "robot": 0,
+   "dock": 0,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 20.388000000000005,
+   "model_time": 17.60947570824873,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.37143837075115604
+  },
+  {
+   "layout": "warehouse4",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 7,
+   "zone": 10,
+   "status": "succeeded",
+   "arrival": 13.156000000000006,
+   "model_time": 11.495093791412856,
+   "deadline": 25.178749391142127,
+   "on_time": true,
+   "loc_err": 0.5864491181561731
+  }
+ ]
+}

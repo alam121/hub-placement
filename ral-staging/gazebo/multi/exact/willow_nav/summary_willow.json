@@ -1,0 +1,249 @@
+{
+ "summary": {
+  "mode": "willow_nav",
+  "layouts": 5,
+  "dispatches": 6,
+  "concurrent_dispatches": 2,
+  "concurrent_3": 0,
+  "overlap_s_total": 13.443999999999996,
+  "legs": 8,
+  "legs_concurrent": 4,
+  "succeeded": 8,
+  "aborted": 0,
+  "timeout": 0,
+  "late": 0,
+  "on_time": 8,
+  "arr_err_mean": 1.172488698022422,
+  "arr_err_p95": 1.4385048583502575,
+  "arr_err_conc_mean": 1.00785570224831,
+  "min_inter_robot": 2.26137197048944,
+  "arr_err_shared_p95": null,
+  "model_gain": [
+   1.274421646762424,
+   2.5013540788080797
+  ],
+  "realized_gain": [
+   1.27442164676242,
+   2.501354078808079
+  ],
+  "layouts_realized_positive": 2,
+  "layouts_model_positive": 2,
+  "layouts_realized_eq_model": 5,
+  "mean_P": 10.511789321789323,
+  "fixed_fail_layouts": [],
+  "model_gain_excl_fixed_fail": [
+   1.274421646762424,
+   2.5013540788080797
+  ],
+  "realized_gain_excl_fixed_fail": [
+   1.27442164676242,
+   2.501354078808079
+  ],
+  "median_model_gain": 0.0,
+  "median_realized_gain": 0.0,
+  "rep_gain_spread_max": 0.0,
+  "mean_realized_fixed": 10.51178932178932
+ },
+ "layouts": [
+  {
+   "layout": "willow0",
+   "pairs": 4,
+   "reps": 1,
+   "P": 8.94877344877345,
+   "Vx": 9.106511544011545,
+   "model_gain": 1.7626783842618683,
+   "realized_la": [
+    9.106511544011543
+   ],
+   "realized_fixed": [
+    8.94877344877345
+   ],
+   "realized_gain": [
+    1.7626783842618483
+   ]
+  },
+  {
+   "layout": "willow1",
+   "pairs": 1,
+   "reps": 1,
+   "P": 11.22020202020202,
+   "Vx": 11.22020202020202,
+   "model_gain": 0.0,
+   "realized_la": [
+    11.22020202020202
+   ],
+   "realized_fixed": [
+    11.22020202020202
+   ],
+   "realized_gain": [
+    0.0
+   ]
+  },
+  {
+   "layout": "willow2",
+   "pairs": 10,
+   "reps": 1,
+   "P": 9.325757575757576,
+   "Vx": 9.75562182915124,
+   "model_gain": 4.609429849550252,
+   "realized_la": [
+    9.75562182915124
+   ],
+   "realized_fixed": [
+    9.325757575757576
+   ],
+   "realized_gain": [
+    4.609429849550252
+   ]
+  },
+  {
+   "layout": "willow3",
+   "pairs": 1,
+   "reps": 1,
+   "P": 11.532106782106784,
+   "Vx": 11.532106782106784,
+   "model_gain": 0.0,
+   "realized_la": [
+    11.532106782106782
+   ],
+   "realized_fixed": [
+    11.532106782106782
+   ],
+   "realized_gain": [
+    0.0
+   ]
+  },
+  {
+   "layout": "willow4",
+   "pairs": 1,
+   "reps": 1,
+   "P": 11.532106782106782,
+   "Vx": 11.532106782106782,
+   "model_gain": 0.0,
+   "realized_la": [
+    11.532106782106782
+   ],
+   "realized_fixed": [
+    11.532106782106782
+   ],
+   "realized_gain": [
+    0.0
+   ]
+  }
+ ],
+ "failed_arcs": {},
+ "legs": [
+  {
+   "layout": "willow1",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 0,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 8.64,
+   "model_time": 7.306531983096442,
+   "deadline": 15.253848959566838,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow1",
+   "concurrent": true,
+   "offset": 1.4035668847618257,
+   "robot": 2,
+   "dock": 7,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 9.084,
+   "model_time": 8.950322266395931,
+   "deadline": 15.253848959566838,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 4.924000000000001,
+   "model_time": 3.5218951416497455,
+   "deadline": 15.119730632859557,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 4.759999999999998,
+   "model_time": 3.5218951416497455,
+   "deadline": 15.119730632859557,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 2,
+   "zone": 2,
+   "status": "succeeded",
+   "arrival": 5.092000000000002,
+   "model_time": 3.8418277998646317,
+   "deadline": 15.119730632859557,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 0,
+   "dock": 2,
+   "zone": 2,
+   "status": "succeeded",
+   "arrival": 5.123999999999995,
+   "model_time": 3.8418277998646317,
+   "deadline": 15.119730632859557,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow2",
+   "concurrent": true,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 4.803999999999995,
+   "model_time": 3.5218951416497455,
+   "deadline": 15.119730632859557,
+   "on_time": true,
+   "loc_err": null
+  },
+  {
+   "layout": "willow2",
+   "concurrent": false,
+   "offset": 0.0,
+   "robot": 2,
+   "dock": 9,
+   "zone": 7,
+   "status": "succeeded",
+   "arrival": 4.980000000000004,
+   "model_time": 3.5218951416497455,
+   "deadline": 15.119730632859557,
+   "on_time": true,
+   "loc_err": null
+  }
+ ]
+}

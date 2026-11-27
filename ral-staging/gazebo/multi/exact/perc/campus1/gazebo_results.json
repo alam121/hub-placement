@@ -1,0 +1,211 @@
+[
+ {
+  "pair": 0,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 1,
+    "zone": 5,
+    "status": "succeeded",
+    "arrival": 8.980000000000002,
+    "model_time": 6.599663291074445,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.6535538041140383
+   },
+   {
+    "robot": 1,
+    "dock": 2,
+    "zone": 11,
+    "status": "succeeded",
+    "arrival": 15.328000000000001,
+    "model_time": 10.82842712474619,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.388535289039737
+   },
+   {
+    "robot": 2,
+    "dock": 5,
+    "zone": 11,
+    "status": "succeeded",
+    "arrival": 11.048,
+    "model_time": 7.495093791412856,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.23493648363098343
+   }
+  ],
+  "min_pair_dist": 0.9291112046545836,
+  "concurrent": true,
+  "overlap_s": 11.048,
+  "wall_s": 38.75503158569336,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 1,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 1,
+    "dock": 2,
+    "zone": 11,
+    "status": "succeeded",
+    "arrival": 17.031999999999996,
+    "model_time": 10.82842712474619,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.8942708097934259
+   },
+   {
+    "robot": 2,
+    "dock": 5,
+    "zone": 11,
+    "status": "succeeded",
+    "arrival": 9.856000000000002,
+    "model_time": 7.495093791412856,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.5008646036731222
+   }
+  ],
+  "min_pair_dist": 1.3251445384973854,
+  "concurrent": true,
+  "overlap_s": 9.856000000000002,
+  "wall_s": 42.9962158203125,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 2,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 2,
+    "dock": 8,
+    "zone": 5,
+    "status": "succeeded",
+    "arrival": 18.943999999999996,
+    "model_time": 18.990187582825715,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.4670959011616887
+   }
+  ],
+  "min_pair_dist": 64.06235144782939,
+  "concurrent": false,
+  "overlap_s": 0.0,
+  "wall_s": 47.74709630012512,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 3,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 4,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 1,
+    "dock": 6,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 12.88000000000001,
+    "model_time": 11.428090415820636,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.19839462809821964
+   },
+   {
+    "robot": 2,
+    "dock": 10,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 5.808000000000007,
+    "model_time": 5.885618083164126,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.35323178183671344
+   }
+  ],
+  "min_pair_dist": 1.7861929665469172,
+  "concurrent": true,
+  "overlap_s": 5.808000000000007,
+  "wall_s": 32.45327639579773,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 5,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 6,
+  "rep": 0,
+  "legs": [
+   {
+    "robot": 0,
+    "dock": 6,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 12.935999999999993,
+    "model_time": 11.428090415820636,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.31507752665655137
+   },
+   {
+    "robot": 1,
+    "dock": 8,
+    "zone": 5,
+    "status": "succeeded",
+    "arrival": 19.37599999999999,
+    "model_time": 18.990187582825715,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.3340063266938779
+   },
+   {
+    "robot": 2,
+    "dock": 10,
+    "zone": 9,
+    "status": "succeeded",
+    "arrival": 5.944000000000003,
+    "model_time": 5.885618083164126,
+    "deadline": 23.902270307301166,
+    "on_time": true,
+    "loc_err": 0.5223178137739896
+   }
+  ],
+  "min_pair_dist": 1.5914915851957847,
+  "concurrent": true,
+  "overlap_s": 12.935999999999993,
+  "wall_s": 48.78524470329285,
+  "min_wall_clearance": null,
+  "min_ped_dist": null
+ },
+ {
+  "pair": 7,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ },
+ {
+  "pair": 8,
+  "rep": 0,
+  "legs": [],
+  "min_pair_dist": null,
+  "concurrent": false
+ }
+]

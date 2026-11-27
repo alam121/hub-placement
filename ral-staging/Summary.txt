@@ -1,13 +1,16 @@
 Summary of multimedia material
 
-The video (100 s) shows (1) the staging problem: robots wait at docks and an
+The video (104 s) shows (1) the staging problem: robots wait at docks and an
 adversary places a burst of alarms; (2) a Gazebo shift with fixed staging
 that the adversary has observed versus a shift with leakage-aware
-randomized staging; (3) why per-dock probabilities do not determine the
-value (Lemma 2 example); (4) when randomization pays as the observation
+randomized staging; (3) why a single shift does not show a
+policy's value (its guarantee is an expectation); (4) when randomization pays as the observation
 probability q grows, closed-loop simulation results and the limits of the
 model; and (5) concurrent three-robot Nav2 execution in Gazebo, showing that
-planning on navigation-verified reachability realizes the planned value.
+planning on navigation-verified reachability with interference-aware
+service points realizes the planned value, also with lidar/AMCL
+localization, drifting odometry and pedestrians; camera-based leakage;
+and the real-building (Willow Garage map) calibration result.
 
 The code archive contains the exact solvers, the simulator, the Gazebo/Nav2
 setup and all raw results needed to reproduce every number and figure in
