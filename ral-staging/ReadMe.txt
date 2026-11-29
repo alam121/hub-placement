@@ -5,6 +5,8 @@ for Capacity-Constrained Multi-Robot Response" (anonymized for review)
 CONTENTS
   video.mp4   Video (104 s, 1280x720, H.264, no audio). Plays in any
               standard player (VLC, QuickTime, Windows Media Player, browser).
+  supplement.pdf  Supplementary material (19 pages): reproducibility
+              protocol, experimental settings and per-layout result tables.
   code/       Source code and raw result data (Python 3.13, NumPy, SciPy,
               numba; Gazebo Harmonic + ROS 2 Jazzy Nav2 for the robot runs).
               The same material is mirrored at
